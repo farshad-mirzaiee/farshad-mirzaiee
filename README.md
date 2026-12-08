@@ -18,6 +18,9 @@ I've always been curious about how computers actually work. I like digging into 
 - Improving my problem-solving skills
 - Continuing to develop front-end projects
 
+- **C programming**: working through *C Programming: A Modern Approach* by K. N. King
+  `████▌░░░░░░░░░░░░░░░░░░░░░` (currently chapter 5 of 26)
+
 ---
 
 <h2 align="center">🛠 Tech Stack</h2>
