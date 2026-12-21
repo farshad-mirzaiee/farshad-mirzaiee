@@ -13,7 +13,7 @@ I've always been curious about how computers actually work. I like digging into 
 ### 01 / current focus
 
 - **C programming** — working through *C Programming: A Modern Approach* by K. N. King<br>
-  `███████▌░░░░░░░░░░░░░░░░░░` currently chapter 5 of 26
+  `███████▌░░░░░░░░░░░░░░░░░░` currently chapter 6 of 26
 - **Computer science** — algorithms, problem-solving, and mathematical foundations
 - **UNIX / Linux** — shell, processes, files, and development tools
 - **42 Common Core** — preparing for the next stage of the curriculum
